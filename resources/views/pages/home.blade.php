@@ -37,12 +37,6 @@
                      image: '{{ asset('images/truck1.jpeg') }}'
                  },
                  {
-                     title: 'Highway Transport Trucks & ICD Feeder Fleet',
-                     tag: 'Logistics Fleet',
-                     icon: 'truck',
-                     image: 'https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=2000&q=85'
-                 },
-                 {
                      title: 'Deep-Sea Ocean Freight & Container Ships',
                      tag: 'Ocean Freight',
                      icon: 'ship',
